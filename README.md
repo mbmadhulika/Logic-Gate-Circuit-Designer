@@ -25,3 +25,6 @@ A Python-based GUI application that allows users to design and simulate digital 
 1. Install Python 3
 2. Download the project
 3. Run
+
+Screenshot:
+<img width="2880" height="1662" alt="image" src="https://github.com/user-attachments/assets/e0ae3210-86ca-4fd0-b3e8-7564d01ac631" />
